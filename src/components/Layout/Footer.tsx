@@ -1,0 +1,39 @@
+import React from 'react';
+
+const Footer: React.FC = () => {
+  return (
+    <footer className="bg-gray-800 text-white py-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <h3 className="text-lg font-semibold mb-4">О нас</h3>
+            <p className="text-gray-400">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Unde culpa quas, accusamus voluptatibus ad maxime quod ex eos aliquam delectus facilis molestias illo obcaecati suscipit consequatur optio. Impedit, voluptate facilis.
+            </p>
+          </div>
+          <div>
+            <h3 className="text-lg font-semibold mb-4">Навигация</h3>
+            <ul className="space-y-2 text-gray-400">
+              <li><a href="/" className="hover:text-white transition-colors">Главная</a></li>
+              <li><a href="/products" className="hover:text-white transition-colors">Продукты</a></li>
+              <li><a href="/offer" className="hover:text-white transition-colors">Оферта</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-lg font-semibold mb-4">Контакты</h3>
+            <address className="text-gray-400 not-italic">
+              <p>123 улица Пушкина, Москва</p>
+              <p>Email: info@example.com</p>
+              <p>Телефон: +7 234 567 89 00</p>
+            </address>
+          </div>
+        </div>
+        <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+          <p>&copy; {new Date().getFullYear()} Store.</p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
